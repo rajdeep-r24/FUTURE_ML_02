@@ -85,10 +85,10 @@ FUTURE_ML_02/
 ---
 
 ## 📸 Dashboard Preview  
-![Dashboard Screenshot 1](../dashboard/SS1.png)
+![Dashboard Screenshot 0](https://github.com/rajdeep-r24/FUTURE_ML_02/blob/1ebe9b47434b1d9ad5fbf5e38e20232b2fdd61d8/dashboard/SS01.png)
+![Dashboard Screenshot 1](https://github.com/rajdeep-r24/FUTURE_ML_02/blob/1ebe9b47434b1d9ad5fbf5e38e20232b2fdd61d8/dashboard/Top_10_Churn_Drivers.png)
 ![Dashboard Screenshot 2](../dashboard/mat_roc.png)
 ![Dashboard Screenshot 3](../dashboard/churn_visuals.png)
-![Dashboard Screenshot 3](../dashboard/churn_drivers.png)
 
 ---
 
@@ -116,5 +116,6 @@ FUTURE_ML_02/
 - **Internship Program** : Future Interns – Machine Learning Track
 
 - **Candidate ID (CIN)** : FIT/SEP25/ML2732
+
 
 - **Task** : Churn Prediction System (Task 2)
